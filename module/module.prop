@@ -1,0 +1,6 @@
+id=oneplus_wifi_fallback
+name=OnePlus Global Fallback DNS (1.1.1.1)
+version=2.0.0
+versionCode=3
+author=ThreePanda
+description=Use 1.1.1.1 in place of the stock ColorOS Wi-Fi and cellular fallback 114.114.114.114. Preserve network-provided DNS.
